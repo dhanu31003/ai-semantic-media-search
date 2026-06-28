@@ -1,0 +1,1 @@
+(media_semantic_search) C:\Users\dhanu\ML-Project-4>streamlit run phase4_streamlit_ui.py
